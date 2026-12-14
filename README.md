@@ -1,6 +1,8 @@
 # Lock the Character, Lock the Look
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/competitions/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+![make.fun bounty](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)
+![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/yuniasandria/character-lock-b534r/rank.svg)
+![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/yuniasandria/character-lock-b534r/reward.svg)
 
 Entry for the make.fun bounty `u-jackxyz72-lock-the-character-lock-the-look-5384e976`
 (top rank reward: rank 1, $2 pot, FREE entry).
