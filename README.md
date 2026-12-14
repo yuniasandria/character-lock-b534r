@@ -7,6 +7,8 @@
 Entry for the make.fun bounty `u-jackxyz72-lock-the-character-lock-the-look-5384e976`
 (top rank reward: rank 1, $2 pot, FREE entry).
 
+Bounty page: https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976
+
 Repository: https://github.com/yuniasandria/character-lock-b534r
 
 `main.py` (pure Python standard library, deterministic) writes one reusable
